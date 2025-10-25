@@ -45,6 +45,8 @@
     width: 100%;
   }
 
+
+
   .custom-bg {
     background-image: url('../images/hero4.png');
 
@@ -82,6 +84,10 @@
   }
 
 
+.navbar {
+  @apply  flex flex-col md:flex-row md:static bg-[#E3E6F3] md:bg-[#E3E6F3] shadow-[0_40px_60px_rgb(0,0,0,0.1)] h-[100vh] md:h-auto md:shadow-none w-[300px] md:w-auto md:pl-0 md:pt-[15px] md:pb-0 fixed items-start top-0 right-[-300px] md:right-0 pt-[180px] pr-0 pb-0 pl-2.5 [&>*]:mb-[25px]  md:items-center justify-start md:justify-center;
+}  
+
 #navbar li.active a {
   text-decoration: underline;
   text-decoration-color: #088178;
@@ -117,3 +123,14 @@
   @apply w-full py-[12px] px-[15px] mb-5 border border-[#e1e1e1] outline-none
 }
 
+.pro {
+  opacity: 0;
+  transition: all 0.5s ease-in-out;
+  transform: scale(0.5);
+  @apply py-2.5 px-2 md:px-3 border border-[#cce7d0] rounded-[25px] cursor-pointer shadow-[20px_20px_30px_rgb(0,0,0,0.02)] my-[15px] ms-0 hover:shadow-[20px_20px_30px_rgb(0,0,0,0.06)] transition duration-200;
+}
+
+.show {
+  opacity: 1;
+  transform: scale(1);
+}
